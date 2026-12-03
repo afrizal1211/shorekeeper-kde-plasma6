@@ -1,0 +1,24 @@
+[1]
+Description=Shorekeeper SSD glass apps
+decorationpolicy=server
+decorationpolicyrule=2
+opacityactive=92
+opacityactiverule=2
+opacityinactive=88
+opacityinactiverule=2
+wmclass=(dolphin|konsole|systemsettings|org\.kde\..*|xdg-desktop-portal-kde|vlc|spectacle|ark|gwenview|okular|kate|kwrite|discover|partitionmanager)
+wmclasscomplete=false
+wmclassmatch=3
+
+[2]
+Description=Shorekeeper inactive glass for CSD apps
+opacityactive=100
+opacityactiverule=2
+opacityinactive=92
+opacityinactiverule=2
+wmclass=(firefox|discord.*|vesktop|TelegramDesktop)
+wmclasscomplete=false
+wmclassmatch=3
+
+[General]
+Order=1,2

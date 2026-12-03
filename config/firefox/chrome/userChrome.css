@@ -1,0 +1,229 @@
+/* Shorekeeper — Midnight Navy Glass Theme for Firefox */
+
+:root,
+:root[lwtheme] {
+  --sk-navy: #080F20;
+  --sk-navy-deep: rgba(8, 15, 32, 0.90);
+  --sk-surface: #101D36;
+  --sk-surface-glass: rgba(16, 29, 54, 0.72);
+  --sk-cyan: #75D8F5;
+  --sk-ice: #B9E5FA;
+  --sk-white: #F2F7FF;
+  --sk-muted: #B7C9DB;
+  --sk-lavender: #B9B9EF;
+  --sk-border: rgba(185, 229, 250, 0.28);
+  --sk-border-strong: rgba(117, 216, 245, 0.55);
+
+  --lwt-accent-color: #080F20 !important;
+  --lwt-text-color: #F2F7FF !important;
+  --toolbar-bgcolor: rgba(8, 15, 32, 0.88) !important;
+  --toolbar-color: #F2F7FF !important;
+  --toolbar-field-background-color: rgba(16, 29, 54, 0.78) !important;
+  --toolbar-field-color: #F2F7FF !important;
+  --toolbar-field-border-color: rgba(185, 229, 250, 0.25) !important;
+  --toolbar-field-focus-background-color: rgba(16, 29, 54, 0.95) !important;
+  --toolbar-field-focus-color: #F2F7FF !important;
+  --toolbar-field-focus-border-color: #75D8F5 !important;
+  --urlbar-box-bgcolor: rgba(117, 216, 245, 0.14) !important;
+  --urlbar-box-hover-bgcolor: rgba(117, 216, 245, 0.24) !important;
+  --urlbar-box-text-color: #B9E5FA !important;
+  --arrowpanel-background: rgba(8, 15, 32, 0.94) !important;
+  --arrowpanel-color: #F2F7FF !important;
+  --arrowpanel-border-color: rgba(185, 229, 250, 0.32) !important;
+  --arrowpanel-border-radius: 14px !important;
+  --panel-separator-color: rgba(185, 229, 250, 0.16) !important;
+  --tab-selected-bgcolor: rgba(16, 29, 54, 0.90) !important;
+  --tab-selected-textcolor: #F2F7FF !important;
+  --tab-hover-background-color: rgba(185, 229, 250, 0.10) !important;
+  --toolbarbutton-hover-background: rgba(185, 229, 250, 0.14) !important;
+  --toolbarbutton-active-background: rgba(117, 216, 245, 0.22) !important;
+  --focus-outline-color: #75D8F5 !important;
+  --sidebar-background-color: #080F20 !important;
+  --sidebar-text-color: #F2F7FF !important;
+  --sidebar-border-color: rgba(185, 229, 250, 0.20) !important;
+}
+
+/* Main chrome & toolbars */
+#main-window,
+#navigator-toolbox {
+  background-color: var(--sk-navy-deep) !important;
+  color: var(--sk-white) !important;
+  border-bottom: 1px solid var(--sk-border) !important;
+}
+
+#TabsToolbar,
+#nav-bar,
+#PersonalToolbar {
+  background: transparent !important;
+  color: var(--sk-white) !important;
+  border: none !important;
+}
+
+#nav-bar {
+  padding: 3px 6px !important;
+}
+
+/* macOS-style traffic light buttons on top-left */
+#TabsToolbar .titlebar-buttonbox-container {
+  order: -1 !important;
+  margin-inline: 10px 8px !important;
+  align-items: center !important;
+}
+
+#TabsToolbar .titlebar-spacer[type="pre-tabs"] {
+  display: none !important;
+}
+
+.titlebar-buttonbox {
+  gap: 8px !important;
+  align-items: center !important;
+}
+
+.titlebar-button {
+  min-width: 12px !important;
+  width: 12px !important;
+  height: 12px !important;
+  min-height: 12px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border-radius: 999px !important;
+  list-style-image: none !important;
+  transition: filter 120ms ease, transform 120ms ease !important;
+}
+
+.titlebar-button > .toolbarbutton-icon {
+  display: none !important;
+}
+
+.titlebar-close {
+  background-color: #FF5F56 !important;
+  border: 0.6px solid #E0443E !important;
+}
+
+.titlebar-min {
+  background-color: #FFBD2E !important;
+  border: 0.6px solid #DEA123 !important;
+}
+
+.titlebar-max,
+.titlebar-restore {
+  background-color: #27C93F !important;
+  border: 0.6px solid #1AAB29 !important;
+}
+
+.titlebar-button:hover {
+  filter: brightness(1.15) !important;
+}
+
+#main-window:-moz-window-inactive .titlebar-button {
+  background-color: rgba(63, 95, 128, 0.55) !important;
+  border-color: transparent !important;
+}
+
+/* Pill Tabs */
+.tabbrowser-tab {
+  margin-inline: 2px !important;
+}
+
+.tab-background {
+  border-radius: 10px !important;
+  margin-block: 4px !important;
+  border: 1px solid transparent !important;
+  transition: background-color 150ms ease, border-color 150ms ease !important;
+}
+
+.tabbrowser-tab:hover .tab-background:not([selected]) {
+  background-color: rgba(185, 229, 250, 0.10) !important;
+  border-color: rgba(185, 229, 250, 0.16) !important;
+}
+
+.tab-background[selected] {
+  background: linear-gradient(180deg, rgba(22, 40, 74, 0.92), rgba(12, 24, 48, 0.90)) !important;
+  border-color: rgba(117, 216, 245, 0.45) !important;
+  box-shadow: 0 0 10px rgba(117, 216, 245, 0.12) !important;
+}
+
+.tab-label[selected] {
+  color: var(--sk-white) !important;
+  font-weight: 500 !important;
+}
+
+.tab-label:not([selected]) {
+  color: var(--sk-muted) !important;
+}
+
+.tab-close-button {
+  border-radius: 999px !important;
+}
+
+.tab-close-button:hover {
+  background-color: rgba(255, 107, 138, 0.25) !important;
+  color: #FF8FA5 !important;
+}
+
+/* URL Bar */
+#urlbar-background {
+  background-color: var(--sk-surface-glass) !important;
+  border: 1px solid var(--sk-border) !important;
+  border-radius: 12px !important;
+  transition: border-color 150ms ease, box-shadow 150ms ease !important;
+}
+
+#urlbar[focused="true"] > #urlbar-background,
+#urlbar[open] > #urlbar-background {
+  background-color: rgba(8, 15, 32, 0.96) !important;
+  border-color: var(--sk-cyan) !important;
+  box-shadow: 0 0 14px rgba(117, 216, 245, 0.22) !important;
+}
+
+.urlbarView-row[selected] {
+  background-color: rgba(117, 216, 245, 0.18) !important;
+  border-radius: 8px !important;
+}
+
+.urlbarView-url {
+  color: var(--sk-cyan) !important;
+}
+
+/* Popups, menus & sidebar */
+menupopup,
+panel {
+  --panel-background: rgba(8, 15, 32, 0.94) !important;
+  --panel-color: #F2F7FF !important;
+  --panel-border-color: rgba(185, 229, 250, 0.32) !important;
+  --panel-border-radius: 14px !important;
+}
+
+menuitem[_moz-menuactive="true"],
+menu[_moz-menuactive="true"] {
+  background-color: rgba(117, 216, 245, 0.18) !important;
+  color: var(--sk-white) !important;
+  border-radius: 6px !important;
+}
+
+#sidebar-box,
+#sidebar-header,
+#sidebar-main {
+  background-color: var(--sk-navy) !important;
+  color: var(--sk-white) !important;
+}
+
+#sidebar-splitter {
+  border-color: var(--sk-border) !important;
+  background-color: var(--sk-border) !important;
+}
+
+/* Findbar */
+findbar {
+  background-color: var(--sk-navy) !important;
+  color: var(--sk-white) !important;
+  border-top: 1px solid var(--sk-border) !important;
+}
+
+/* Status panel */
+#statuspanel-label {
+  background-color: rgba(8, 15, 32, 0.92) !important;
+  color: var(--sk-ice) !important;
+  border: 1px solid var(--sk-border) !important;
+  border-radius: 8px !important;
+}

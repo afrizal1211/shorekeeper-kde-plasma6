@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <style>
+      .bg { fill: #080F20; fill-opacity: 0.28; }
+      .bd { fill: #B9E5FA; fill-opacity: 0.32; }
+      .mask { fill: #000000; }
+    </style>
+  </defs>
+  <g id="center"><rect class="bg" x="16" y="16" width="32" height="32"/></g>
+  <g id="top">
+    <rect class="bg" x="16" y="1" width="32" height="15"/>
+    <rect class="bd" x="16" y="0" width="32" height="1"/>
+  </g>
+  <g id="bottom">
+    <rect class="bg" x="16" y="48" width="32" height="15"/>
+    <rect class="bd" x="16" y="63" width="32" height="1"/>
+  </g>
+  <g id="left">
+    <rect class="bg" x="1" y="16" width="15" height="32"/>
+    <rect class="bd" x="0" y="16" width="1" height="32"/>
+  </g>
+  <g id="right">
+    <rect class="bg" x="48" y="16" width="15" height="32"/>
+    <rect class="bd" x="63" y="16" width="1" height="32"/>
+  </g>
+  <g id="topleft">
+    <path class="bg" d="M16,1 A15,15 0 0 0 1,16 L16,16 Z"/>
+    <path class="bd" d="M16,0 A16,16 0 0 0 0,16 L1,16 A15,15 0 0 1 16,1 Z"/>
+  </g>
+  <g id="topright">
+    <path class="bg" d="M48,1 A15,15 0 0 1 63,16 L48,16 Z"/>
+    <path class="bd" d="M48,0 A16,16 0 0 1 64,16 L63,16 A15,15 0 0 0 48,1 Z"/>
+  </g>
+  <g id="bottomleft">
+    <path class="bg" d="M1,48 A15,15 0 0 0 16,63 L16,48 Z"/>
+    <path class="bd" d="M0,48 A16,16 0 0 0 16,64 L16,63 A15,15 0 0 1 1,48 Z"/>
+  </g>
+  <g id="bottomright">
+    <path class="bg" d="M48,63 A15,15 0 0 0 63,48 L48,48 Z"/>
+    <path class="bd" d="M48,64 A16,16 0 0 0 64,48 L63,48 A15,15 0 0 1 48,63 Z"/>
+  </g>
+  <g id="mask-center"><rect class="mask" x="16" y="16" width="32" height="32"/></g>
+  <g id="mask-top"><rect class="mask" x="16" y="0" width="32" height="16"/></g>
+  <g id="mask-bottom"><rect class="mask" x="16" y="48" width="32" height="16"/></g>
+  <g id="mask-left"><rect class="mask" x="0" y="16" width="16" height="32"/></g>
+  <g id="mask-right"><rect class="mask" x="48" y="16" width="16" height="32"/></g>
+  <g id="mask-topleft"><path class="mask" d="M16,0 A16,16 0 0 0 0,16 L16,16 Z"/></g>
+  <g id="mask-topright"><path class="mask" d="M48,0 A16,16 0 0 1 64,16 L48,16 Z"/></g>
+  <g id="mask-bottomleft"><path class="mask" d="M0,48 A16,16 0 0 0 16,64 L16,48 Z"/></g>
+  <g id="mask-bottomright"><path class="mask" d="M48,64 A16,16 0 0 0 64,48 L48,48 Z"/></g>
+  <rect id="hint-tile-center" x="0" y="0" width="1" height="1" fill="none"/>
+  <rect id="hint-stretch-borders" x="0" y="0" width="1" height="1" fill="none"/>
+  <rect id="hint-top-margin" x="31" y="0" width="2" height="4" fill="none"/>
+  <rect id="hint-bottom-margin" x="31" y="60" width="2" height="4" fill="none"/>
+  <rect id="hint-left-margin" x="0" y="31" width="8" height="2" fill="none"/>
+  <rect id="hint-right-margin" x="56" y="31" width="8" height="2" fill="none"/>
+</svg>

@@ -1,0 +1,67 @@
+/* Shorekeeper — Midnight Navy Theme for Firefox Internal Pages */
+
+@-moz-document url-prefix("about:home"),
+               url-prefix("about:newtab"),
+               url-prefix("about:privatebrowsing") {
+  :root {
+    --newtab-background-color: #080F20 !important;
+    --newtab-background-color-secondary: rgba(16, 29, 54, 0.72) !important;
+    --newtab-text-primary-color: #F2F7FF !important;
+    --newtab-text-secondary-color: #B7C9DB !important;
+    --newtab-primary-action-background: #75D8F5 !important;
+    --newtab-primary-action-background-dimmed: rgba(117, 216, 245, 0.25) !important;
+    --newtab-element-hover-color: rgba(185, 229, 250, 0.14) !important;
+    --newtab-border-color: rgba(185, 229, 250, 0.25) !important;
+  }
+
+  body {
+    background-color: #080F20 !important;
+    background-image:
+      linear-gradient(180deg, rgba(8, 15, 32, 0.62) 0%, rgba(8, 15, 32, 0.78) 100%),
+      url("shorekeeper_bg.png") !important;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-attachment: fixed !important;
+    color: #F2F7FF !important;
+  }
+
+  .search-wrapper .search-handoff-button,
+  .search-wrapper input {
+    background-color: rgba(8, 15, 32, 0.68) !important;
+    backdrop-filter: blur(14px) !important;
+    border: 1px solid rgba(185, 229, 250, 0.30) !important;
+    border-radius: 16px !important;
+    color: #F2F7FF !important;
+    box-shadow: 0 8px 24px rgba(4, 8, 18, 0.45) !important;
+  }
+
+  .top-site-outer .tile {
+    background-color: rgba(8, 15, 32, 0.56) !important;
+    backdrop-filter: blur(12px) !important;
+    border: 1px solid rgba(185, 229, 250, 0.24) !important;
+    border-radius: 16px !important;
+  }
+
+  .top-site-outer:hover .tile {
+    border-color: rgba(117, 216, 245, 0.55) !important;
+    background-color: rgba(16, 29, 54, 0.72) !important;
+  }
+}
+
+@-moz-document url-prefix("about:preferences"),
+               url-prefix("about:addons"),
+               url-prefix("about:config"),
+               url-prefix("about:settings") {
+  :root {
+    --in-content-page-background: #080F20 !important;
+    --in-content-page-color: #F2F7FF !important;
+    --in-content-box-background: #101D36 !important;
+    --in-content-box-border-color: rgba(185, 229, 250, 0.25) !important;
+    --in-content-primary-button-background: #75D8F5 !important;
+    --in-content-primary-button-background-hover: #B9E5FA !important;
+    --in-content-primary-button-text-color: #080F20 !important;
+    --in-content-accent-color: #75D8F5 !important;
+    --in-content-link-color: #75D8F5 !important;
+    --in-content-table-background: #101D36 !important;
+  }
+}

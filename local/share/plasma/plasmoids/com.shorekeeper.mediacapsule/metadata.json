@@ -1,0 +1,13 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{"Name": "OpenCode"}],
+    "Category": "Multimedia",
+    "Description": "Shorekeeper MPRIS media capsule",
+    "Icon": "media-playback-start",
+    "Id": "com.shorekeeper.mediacapsule",
+    "Name": "Shorekeeper Media",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,13 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{"Name": "OpenCode"}],
+    "Category": "Date and Time",
+    "Description": "Shorekeeper monthly calendar",
+    "Icon": "office-calendar",
+    "Id": "com.shorekeeper.calendar",
+    "Name": "Shorekeeper Calendar",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

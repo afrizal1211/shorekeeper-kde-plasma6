@@ -1,0 +1,5 @@
+[Style]
+MenuOpacity=78
+
+[Windeco]
+DrawBorderOnMaximizedWindows=false

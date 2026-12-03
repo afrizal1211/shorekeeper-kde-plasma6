@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=Shorekeeper Glass
+X-KDE-PluginInfo-Name=Shorekeeper-Glass
+X-KDE-PluginInfo-Author=OpenCode
+X-KDE-PluginInfo-EnabledByDefault=true
+X-Plasma-API=5.0
+
+[Wallpaper]
+defaultWallpaperTheme=Next
+defaultFileSuffix=.png
+defaultWidth=1920
+defaultHeight=1080

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <defs>
+    <style>
+      .none { fill: none; }
+      .hover-bg { fill: #B9E5FA; fill-opacity: 0.14; }
+      .hover-bd { fill: none; stroke: #B9E5FA; stroke-opacity: 0.28; stroke-width: 1; }
+      .focus-bg { fill: #75D8F5; fill-opacity: 0.16; }
+      .focus-dot { fill: #75D8F5; fill-opacity: 0.95; }
+      .focus-glow { fill: #75D8F5; fill-opacity: 0.32; }
+      .min-dot { fill: #B7C9DB; fill-opacity: 0.55; }
+      .att-bg { fill: #75D8F5; fill-opacity: 0.26; }
+    </style>
+  </defs>
+  <!-- normal (transparent) -->
+  <g id="normal-center"><rect class="none" x="10" y="10" width="28" height="28"/></g>
+  <g id="normal-top"><rect class="none" x="10" y="0" width="28" height="10"/></g>
+  <g id="normal-bottom"><rect class="none" x="10" y="38" width="28" height="10"/></g>
+  <g id="normal-left"><rect class="none" x="0" y="10" width="10" height="28"/></g>
+  <g id="normal-right"><rect class="none" x="38" y="10" width="10" height="28"/></g>
+  <g id="normal-topleft"><rect class="none" x="0" y="0" width="10" height="10"/></g>
+  <g id="normal-topright"><rect class="none" x="38" y="0" width="10" height="10"/></g>
+  <g id="normal-bottomleft"><rect class="none" x="0" y="38" width="10" height="10"/></g>
+  <g id="normal-bottomright"><rect class="none" x="38" y="38" width="10" height="10"/></g>
+
+  <!-- hover -->
+  <g id="hover-center"><rect class="hover-bg" x="10" y="10" width="28" height="28"/></g>
+  <g id="hover-top"><rect class="hover-bg" x="10" y="0" width="28" height="10"/><line class="hover-bd" x1="10" y1="0.5" x2="38" y2="0.5"/></g>
+  <g id="hover-bottom"><rect class="hover-bg" x="10" y="38" width="28" height="10"/><line class="hover-bd" x1="10" y1="47.5" x2="38" y2="47.5"/></g>
+  <g id="hover-left"><rect class="hover-bg" x="0" y="10" width="10" height="28"/><line class="hover-bd" x1="0.5" y1="10" x2="0.5" y2="38"/></g>
+  <g id="hover-right"><rect class="hover-bg" x="38" y="10" width="10" height="28"/><line class="hover-bd" x1="47.5" y1="10" x2="47.5" y2="38"/></g>
+  <g id="hover-topleft"><path class="hover-bg" d="M10,0 A10,10 0 0 0 0,10 L10,10 Z"/><path class="hover-bd" d="M0.5,10 A9.5,9.5 0 0 1 10,0.5"/></g>
+  <g id="hover-topright"><path class="hover-bg" d="M38,0 A10,10 0 0 1 48,10 L38,10 Z"/><path class="hover-bd" d="M38,0.5 A9.5,9.5 0 0 1 47.5,10"/></g>
+  <g id="hover-bottomleft"><path class="hover-bg" d="M0,38 A10,10 0 0 0 10,48 L10,38 Z"/><path class="hover-bd" d="M10,47.5 A9.5,9.5 0 0 1 0.5,38"/></g>
+  <g id="hover-bottomright"><path class="hover-bg" d="M38,48 A10,10 0 0 0 48,38 L38,38 Z"/><path class="hover-bd" d="M47.5,38 A9.5,9.5 0 0 1 38,47.5"/></g>
+
+  <!-- focus (active window with glowing #75D8F5 bottom dot/pill) -->
+  <g id="focus-center"><rect class="focus-bg" x="10" y="10" width="28" height="28"/></g>
+  <g id="focus-top"><rect class="focus-bg" x="10" y="0" width="28" height="10"/></g>
+  <g id="focus-bottom">
+    <rect class="focus-bg" x="10" y="38" width="28" height="10"/>
+    <rect class="focus-glow" x="16" y="42" width="16" height="4" rx="2"/>
+    <rect class="focus-dot" x="18" y="43" width="12" height="2.5" rx="1.25"/>
+  </g>
+  <g id="focus-left"><rect class="focus-bg" x="0" y="10" width="10" height="28"/></g>
+  <g id="focus-right"><rect class="focus-bg" x="38" y="10" width="10" height="28"/></g>
+  <g id="focus-topleft"><path class="focus-bg" d="M10,0 A10,10 0 0 0 0,10 L10,10 Z"/></g>
+  <g id="focus-topright"><path class="focus-bg" d="M38,0 A10,10 0 0 1 48,10 L38,10 Z"/></g>
+  <g id="focus-bottomleft"><path class="focus-bg" d="M0,38 A10,10 0 0 0 10,48 L10,38 Z"/></g>
+  <g id="focus-bottomright"><path class="focus-bg" d="M38,48 A10,10 0 0 0 48,38 L38,38 Z"/></g>
+
+  <!-- south-focus (bottom panel active dot) -->
+  <g id="south-focus-center"><rect class="focus-bg" x="10" y="10" width="28" height="28"/></g>
+  <g id="south-focus-top"><rect class="focus-bg" x="10" y="0" width="28" height="10"/></g>
+  <g id="south-focus-bottom">
+    <rect class="focus-bg" x="10" y="38" width="28" height="10"/>
+    <rect class="focus-glow" x="16" y="42" width="16" height="4" rx="2"/>
+    <rect class="focus-dot" x="18" y="43" width="12" height="2.5" rx="1.25"/>
+  </g>
+  <g id="south-focus-left"><rect class="focus-bg" x="0" y="10" width="10" height="28"/></g>
+  <g id="south-focus-right"><rect class="focus-bg" x="38" y="10" width="10" height="28"/></g>
+  <g id="south-focus-topleft"><path class="focus-bg" d="M10,0 A10,10 0 0 0 0,10 L10,10 Z"/></g>
+  <g id="south-focus-topright"><path class="focus-bg" d="M38,0 A10,10 0 0 1 48,10 L38,10 Z"/></g>
+  <g id="south-focus-bottomleft"><path class="focus-bg" d="M0,38 A10,10 0 0 0 10,48 L10,38 Z"/></g>
+  <g id="south-focus-bottomright"><path class="focus-bg" d="M38,48 A10,10 0 0 0 48,38 L38,38 Z"/></g>
+
+  <!-- minimized -->
+  <g id="minimized-center"><rect class="none" x="10" y="10" width="28" height="28"/></g>
+  <g id="minimized-top"><rect class="none" x="10" y="0" width="28" height="10"/></g>
+  <g id="minimized-bottom">
+    <rect class="none" x="10" y="38" width="28" height="10"/>
+    <circle class="min-dot" cx="24" cy="44" r="2"/>
+  </g>
+  <g id="minimized-left"><rect class="none" x="0" y="10" width="10" height="28"/></g>
+  <g id="minimized-right"><rect class="none" x="38" y="10" width="10" height="28"/></g>
+  <g id="minimized-topleft"><rect class="none" x="0" y="0" width="10" height="10"/></g>
+  <g id="minimized-topright"><rect class="none" x="38" y="0" width="10" height="10"/></g>
+  <g id="minimized-bottomleft"><rect class="none" x="0" y="38" width="10" height="10"/></g>
+  <g id="minimized-bottomright"><rect class="none" x="38" y="38" width="10" height="10"/></g>
+
+  <!-- attention -->
+  <g id="attention-center"><rect class="att-bg" x="10" y="10" width="28" height="28"/></g>
+  <g id="attention-top"><rect class="att-bg" x="10" y="0" width="28" height="10"/></g>
+  <g id="attention-bottom"><rect class="att-bg" x="10" y="38" width="28" height="10"/><circle class="focus-dot" cx="24" cy="44" r="2.5"/></g>
+  <g id="attention-left"><rect class="att-bg" x="0" y="10" width="10" height="28"/></g>
+  <g id="attention-right"><rect class="att-bg" x="38" y="10" width="10" height="28"/></g>
+  <g id="attention-topleft"><path class="att-bg" d="M10,0 A10,10 0 0 0 0,10 L10,10 Z"/></g>
+  <g id="attention-topright"><path class="att-bg" d="M38,0 A10,10 0 0 1 48,10 L38,10 Z"/></g>
+  <g id="attention-bottomleft"><path class="att-bg" d="M0,38 A10,10 0 0 0 10,48 L10,38 Z"/></g>
+  <g id="attention-bottomright"><path class="att-bg" d="M38,48 A10,10 0 0 0 48,38 L38,38 Z"/></g>
+
+  <rect id="hint-tile-center" x="0" y="0" width="1" height="1" fill="none"/>
+  <rect id="hint-stretch-borders" x="0" y="0" width="1" height="1" fill="none"/>
+  <rect id="normal-hint-top-margin" x="23" y="0" width="2" height="2" fill="none"/>
+  <rect id="normal-hint-bottom-margin" x="23" y="46" width="2" height="2" fill="none"/>
+  <rect id="normal-hint-left-margin" x="0" y="23" width="2" height="2" fill="none"/>
+  <rect id="normal-hint-right-margin" x="46" y="23" width="2" height="2" fill="none"/>
+</svg>

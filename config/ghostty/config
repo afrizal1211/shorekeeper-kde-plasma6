@@ -1,0 +1,34 @@
+# Shorekeeper — Wuthering Waves inspired
+background = #080F20
+foreground = #F2F7FF
+cursor-color = #75D8F5
+cursor-text = #080F20
+selection-background = #2C5884
+selection-foreground = #F2F7FF
+
+palette = 0=#101D36
+palette = 1=#ff6b8a
+palette = 2=#7ee2b8
+palette = 3=#ffd37a
+palette = 4=#75D8F5
+palette = 5=#B9B9EF
+palette = 6=#B9E5FA
+palette = 7=#DDEEFF
+palette = 8=#3f5f80
+palette = 9=#ff8fa5
+palette = 10=#9ff0c9
+palette = 11=#ffe09a
+palette = 12=#8ad7ff
+palette = 13=#cbc0ff
+palette = 14=#d0f0ff
+palette = 15=#F2F7FF
+
+font-family = JetBrains Mono
+font-size = 10.5
+window-padding-x = 16
+window-padding-y = 14
+window-padding-balance = true
+window-theme = ghostty
+gtk-titlebar = true
+background-opacity = 0.58
+background-blur = true

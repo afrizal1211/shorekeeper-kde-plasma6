@@ -1,0 +1,6 @@
+[Notifications]
+LowPriorityHistory=true
+LowPriorityPopup=false
+PopupPosition=TopRight
+PopupTimeout=2500
+ShowInHistory=true

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12">
+  <g id="active-center"><circle cx="6" cy="6" r="5.5" fill="#27C93F" stroke="#1AAB29" stroke-width="0.6"/></g>
+  <g id="hover-center"><circle cx="6" cy="6" r="5.5" fill="#27C93F" stroke="#1AAB29" stroke-width="0.6"/><path d="M3.8,6 L8.2,6 M6,3.8 L6,8.2" stroke="#004D0A" stroke-width="1.1" stroke-linecap="round"/></g>
+  <g id="pressed-center"><circle cx="6" cy="6" r="5.5" fill="#1AAB29"/><path d="M3.8,6 L8.2,6 M6,3.8 L6,8.2" stroke="#003306" stroke-width="1.1" stroke-linecap="round"/></g>
+  <g id="inactive-center"><circle cx="6" cy="6" r="5.5" fill="#3F5F80" fill-opacity="0.55"/></g>
+</svg>

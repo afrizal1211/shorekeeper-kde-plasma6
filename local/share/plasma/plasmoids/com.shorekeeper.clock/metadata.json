@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{"Name": "OpenCode"}],
+    "Category": "Date and Time",
+    "Description": "Shorekeeper digital clock with subtle radial markings",
+    "Icon": "clock",
+    "Id": "com.shorekeeper.clock",
+    "Name": "Shorekeeper Clock",
+    "Version": "1.0",
+    "Website": ""
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

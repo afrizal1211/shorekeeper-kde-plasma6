@@ -1,0 +1,69 @@
+/* Shorekeeper Midnight Navy Glass — GTK 3 */
+@define-color window_bg_color rgba(8, 15, 32, 0.28);
+@define-color window_fg_color #F2F7FF;
+@define-color view_bg_color rgba(16, 29, 54, 0.42);
+@define-color view_fg_color #F2F7FF;
+@define-color headerbar_bg_color rgba(8, 15, 32, 0.78);
+@define-color headerbar_fg_color #F2F7FF;
+@define-color headerbar_border_color rgba(185, 229, 250, 0.28);
+@define-color sidebar_bg_color rgba(8, 15, 32, 0.64);
+@define-color sidebar_fg_color #F2F7FF;
+@define-color popover_bg_color rgba(16, 29, 54, 0.86);
+@define-color popover_fg_color #F2F7FF;
+@define-color dialog_bg_color rgba(16, 29, 54, 0.86);
+@define-color dialog_fg_color #F2F7FF;
+@define-color accent_bg_color #75D8F5;
+@define-color accent_fg_color #080F20;
+@define-color accent_color #75D8F5;
+
+window, .background {
+  border: 1px solid rgba(185, 229, 250, 0.30);
+}
+
+headerbar {
+  min-height: 28px;
+  padding: 0 8px;
+  border-bottom: 1px solid rgba(185, 229, 250, 0.24);
+}
+
+popover, menu, .menu, .context-menu {
+  border: 1px solid rgba(185, 229, 250, 0.32);
+  border-radius: 12px;
+}
+
+/* macOS traffic-light titlebuttons */
+headerbar button.titlebutton {
+  min-width: 12px;
+  min-height: 12px;
+  padding: 0;
+  margin: 0 4px;
+  border-radius: 999px;
+  color: transparent;
+  box-shadow: none;
+  background-image: none;
+}
+
+headerbar button.titlebutton.close {
+  background-color: #FF5F56;
+  border: 1px solid #E0443E;
+}
+
+headerbar button.titlebutton.minimize {
+  background-color: #FFBD2E;
+  border: 1px solid #DEA123;
+}
+
+headerbar button.titlebutton.maximize {
+  background-color: #27C93F;
+  border: 1px solid #1AAB29;
+}
+
+headerbar button.titlebutton:hover {
+  color: #080F20;
+}
+
+headerbar button.titlebutton:backdrop {
+  background-color: rgba(63, 95, 128, 0.55);
+  border-color: transparent;
+}
+@import 'colors.css';

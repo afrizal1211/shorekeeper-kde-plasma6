@@ -1,0 +1,14 @@
+{
+  "KPlugin": {
+    "Authors": [{"Name": "OpenCode"}],
+    "Category": "",
+    "Description": "Shorekeeper frosted glass theme",
+    "EnabledByDefault": true,
+    "Id": "Shorekeeper-Glass",
+    "License": "MIT",
+    "Name": "Shorekeeper Glass",
+    "Version": "1.0"
+  },
+  "X-Plasma-API": "5.0",
+  "KPackageStructure": "Plasma/Theme"
+}
