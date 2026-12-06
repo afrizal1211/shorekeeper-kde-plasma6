@@ -12,7 +12,6 @@ PlasmoidItem {
     Plasmoid.backgroundHints: "NoBackground"
 
     Mpris.Mpris2Model { id: mprisModel }
-    NotificationOverlay { id: notifOverlay }
     readonly property var player: mprisModel.currentPlayer
     readonly property bool hasPlayer: player && player.playbackStatus !== Mpris.PlaybackStatus.Stopped
     readonly property string track: hasPlayer

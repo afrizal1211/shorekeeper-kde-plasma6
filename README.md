@@ -43,7 +43,7 @@ This setup replaces Plasma's milky default overlays with **28% Midnight Navy (`#
 - **Custom QML Plasmoids (`local/share/plasma/plasmoids/`):**
   - `com.shorekeeper.calendar`: `216×216` glass card (`radius: 22`) with dynamic 5/6-row grid centering, uppercase month title, and glowing `#75D8F5` current-day badge.
   - `com.shorekeeper.clock`: `216×216` glass card (`radius: 22`) with a 60-tick rounded-rectangle perimeter ring and clean bold `HH:mm` readout.
-  - `com.shorekeeper.mediacapsule`: Flattened top-center capsule (`[Bell + #75D8F5 dot] | HH:mm | ♪ Track |< ▶ >|`) plus `NotificationOverlay.qml` (`LayerShell.Window` `275px` compact glass notification pills aligned `8px` below the top-right tray).
+  - `com.shorekeeper.mediacapsule`: Flattened top-center capsule (`[Bell + #75D8F5 dot] | HH:mm | ♪ Track |< ▶ >|`). Notifications use the native Plasma popup, styled by the Shorekeeper desktop theme.
 - **Window Chrome & KWin (`local/share/aurorae/themes/Shorekeeper-Glass/`, `config/kwinrc`, `config/kwinrulesrc`):**
   - Custom `Shorekeeper-Glass` Aurorae theme with centered `12×12` macOS-style Red/Yellow/Green window controls on the top-left (`ButtonsOnLeft=XIA`).
   - Blur enabled (`BlurStrength=4`, `NoiseStrength=0`) with `contrastEnabled=false` to eliminate grey wash.
